@@ -1,0 +1,94 @@
+<resources>
+
+    <string name="app_name">Password Manager</string>
+    <string name="app_logo_description">App logo - lock icon</string>
+
+    <string name="hint_master_password">Enter Master Password</string>
+    <string name="login_button">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <string name="setup_title">First Time Setup</string>
+    <string name="hint_create_master_password">Create Master Password</string>
+    <string name="hint_confirm_master_password">Confirm Master Password</string>
+    <string name="security_question_label">Security Question (for password recovery)</string>
+    <string name="hint_security_answer">Your Answer</string>
+    <string name="button_complete_setup">Complete Setup</string>
+
+    <string name="forgot_password_title">Forgot Password</string>
+    <string name="security_question_display">Security Question:</string>
+    <string name="button_verify_answer">Verify Answer</string>
+    <string name="hint_new_master_password">New Master Password</string>
+    <string name="hint_confirm_new_password">Confirm New Password</string>
+    <string name="button_reset_password">Reset Password</string>
+
+    <string name="hint_site_name">Site Name</string>
+    <string name="hint_user_name">Username</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="site_prefix">www.</string>
+
+    <string name="add_password">Add Password</string>
+    <string name="edit_password">Edit Password</string>
+
+    <string name="button_add_password">Add Password</string>
+    <string name="button_add_password_desc">Add password</string>
+    <string name="button_update_password">Update Password</string>
+    <string name="button_update_password_desc">Tap to update this password</string>
+    <string name="button_delete_password">Delete Password</string>
+    <string name="button_delete_password_desc">Tap to delete this password</string>
+
+    <string name="username_password">%1$s | %2$s</string>
+
+    <string name="security_question_hint">Security Question</string>
+    <string name="security_answer_hint">Security Answer</string>
+    <string name="security_question_with_placeholder">Security Question: %1$s</string>
+
+    <string name="bank_pin_hint">Bank Account PIN (6 digits)</string>
+
+    <string name="fill_all_fields">Please fill all fields</string>
+    <string name="fill_security_fields">Please fill security question and answer</string>
+    <string name="pin_must_be_6_digits">Bank PIN must be exactly 6 digits</string>
+    <string name="please_enter_password">Please enter password</string>
+    <string name="wrong_password">Wrong password</string>
+    <string name="login_successful_welcome">Login successful. Welcome, %1$s!</string>
+    <string name="password_saved">Password saved successfully</string>
+    <string name="error_loading_password">Error loading password</string>
+    <string name="password_not_found">Password not found</string>
+    <string name="password_updated">Password updated</string>
+    <string name="password_deleted">Password deleted</string>
+    <string name="no_user_found_setup_first">No user found. Please setup first.</string>
+    <string name="enter_security_answer">Please enter your answer</string>
+    <string name="verification_successful">Verification successful! You can now reset your password.</string>
+    <string name="incorrect_answer">Incorrect answer</string>
+    <string name="verify_identity_first">Please verify your identity first</string>
+    <string name="passwords_do_not_match">Passwords do not match</string>
+    <string name="password_min_length">Password must be at least 4 characters</string>
+    <string name="password_reset_successfully">Password reset successfully! Please login with your new password.</string>
+    <string name="setup_complete_login">Setup complete! Please login.</string>
+
+    <string name="sign_out">Sign Out</string>
+    <string name="reset_app">Reset App</string>
+    <string name="logout_message">Thank you. Logged out successfully.</string>
+    <string name="logout_message_with_name">Thank you, %1$s. Logged out successfully.</string>
+    <string name="default_user_name">User</string>
+
+    <string-array name="security_questions">
+        <item>What was your first pet\'s name?</item>
+        <item>What is your mother\'s maiden name?</item>
+        <item>What city were you born in?</item>
+        <item>What was your first school\'s name?</item>
+        <item>What is your favorite book?</item>
+        <item>What is your favorite movie?</item>
+        <item>What was your childhood nickname?</item>
+        <item>What is your favorite food?</item>
+    </string-array>
+
+    <string name="verify_access_title">Verify Access</string>
+    <string name="verify_access_message">Enter your master password to view this saved password.</string>
+    <string name="button_verify_access">Verify</string>
+    <string name="access_verification_failed">Incorrect master password</string>
+    <string name="button_save_password">Save Password</string>
+    <string name="view_password">View Password</string>
+    <string name="no_changes_toast">Please modify any information before pressing update password!</string>
+
+</resources>
